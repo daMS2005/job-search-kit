@@ -101,6 +101,7 @@ function nav(cur){
   }).join('');
   document.getElementById('nav').innerHTML=
     `<a href="#profile" class="${cur==='profile'?'on':''}"><div class="co">My profile</div><div class="ro">Contact, education, EEO</div></a>
+     <a href="#leads" class="${cur==='leads'?'on':''}"><div class="co">Leads</div><div class="ro">${DATA.leads.filter(l=>l.status==='new').length} new · from find_jobs.py and searches</div></a>
      <div class="navhead">Job postings · newest first</div>${items}`;
 }
 
@@ -122,11 +123,20 @@ function viewProfile(){
   return `<h1>My profile</h1><div class="role">Standard answers for every form</div>`+
     DATA.profile.map(g=>card(g.group,g.fields.map(([l,v])=>field(l,v,'')).join(''))).join('');
 }
+function viewLeads(){
+  if(!DATA.leads.length) return `<h1>Leads</h1><div class="role">No leads yet. Ask Claude to "find me jobs".</div>`;
+  return `<h1>Leads</h1><div class="role">Matches for your search specs, best first. Pick one and say "add this job".</div>`+
+    DATA.leads.map(l=>`<section class="card"><h2>${esc(l.score)} · ${esc(l.status)} · found ${fmt(l.found)}</h2>
+      <div class="f"><div class="lab">${esc(l.company)}</div><div class="val long">${esc(l.title)}</div>
+      <a class="btnlink" target="_blank" href="${esc(l.url)}">Open ↗</a>
+      <div class="note">${esc([l.location,l.workplace,l.salary,l.level].filter(Boolean).join(' · '))}</div>
+      <div class="note">${esc(l.why)}</div></div></section>`).join('');
+}
 function render(){
   const id=location.hash.slice(1)||DATA.apps[0]?.id||'profile';
   const a=DATA.apps.find(x=>x.id===id);
-  nav(a?a.id:'profile');
-  document.getElementById('view').innerHTML=a?viewApp(a):viewProfile();
+  nav(a?a.id:id==='leads'?'leads':'profile');
+  document.getElementById('view').innerHTML=a?viewApp(a):id==='leads'?viewLeads():viewProfile();
   document.getElementById('q').value='';window.scrollTo(0,0);
 }
 document.addEventListener('click',e=>{

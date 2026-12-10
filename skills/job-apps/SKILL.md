@@ -22,6 +22,9 @@ $HUB/sessions/            opening prompts for the MAIN, TEXT and ANALYSIS chats
 $HUB/tools/traffic.py     site traffic report (portfolio-traffic skill); known-visitors.json, traffic-changes.csv
 $HUB/resumes/             common.tex (layout + header), one base CV per kind of role (resume-<kind>.tex), cover-letter.tex
 $HUB/tools/terms.txt      the user's keyword vocabulary for preflight
+$HUB/targets.csv          companies to watch: company, careers (careers URL or board slug), ats (blank = auto-detect), note
+$HUB/tools/find_jobs.py   checks every target's public job board against the `search` block in profile.json → leads.csv
+$HUB/leads.csv            matching postings to review: found, company, title, location, workplace, salary, level, score, why, url, ats, status
 $HUB/companies/_template/ empty ledger.csv + people.csv to copy for a new company (copy only when the file is missing; otherwise append, since other sessions may be writing the same files)
 $HUB/companies/<company>/ ONE FOLDER PER COMPANY
     ledger.csv            everything about this company, dated (kinds below)
@@ -37,6 +40,8 @@ $HUB/companies/<company>/ ONE FOLDER PER COMPANY
 
 **Company ledger.csv** columns: `date`, `application` (A-id or empty for company-wide), `kind`, `title`, `detail`, `file_or_sources`. Kinds: `about` · `listing` · `research` · `hook` · `fit` · `keywords` · `cv-version` · `cover-letter` · `form-answer` · `email` · `interview` · `interview-prep` · `event`.
 
+**leads.csv** `status`: new · shortlisted · added (went through "add a job") · skipped · applied. A lead is not an application; it becomes one only through "add a job".
+
 **people.csv** `dm_status`: to-dm · drafted · sent · followed-up · replied · no-reply · hold-* (not to send).
 
 Rules for all CSVs: use a real CSV reader/writer and keep the header order; never splice rows as plain text. Append new rows; when rewriting a CSV, write a temp file and rename it over the original (see `save()` in `tools/merge.py`), so a failed write never truncates a ledger. Dates are `YYYY-MM-DD`; folder names are lowercase-hyphenated. Never delete history; change status or add a dated event. Every action updates both levels: the global row in applications.csv and the company's ledger/people. The hub is private: never publish it or commit credentials. Save curated research and application files here, not transcripts or scratch.
@@ -44,8 +49,9 @@ Rules for all CSVs: use a real CSV reader/writer and keep the header order; neve
 ## Set up ("set up my job search")
 
 1. Ask the user for the 2 to 4 kinds of roles they target (for example "strategy analyst, marketing coordinator", "junior designer, design assistant", "software engineer, data analyst") and keep one base CV per kind in `resumes/` (`resume-<kind>.tex`, copied from `resume-example.tex`). Record the kinds and what each base emphasizes in `notes.md` §2.
-2. Make sure `notes.md`, `voice.md` and `profile.json` are filled; if a section is empty, ask for it once, in one batched question.
-3. Set up three standing chats, each with one job. Their opening prompts are in `$HUB/sessions/`:
+2. Ask for the search specs and fill the `search` block in `profile.json` (see the example): titles to match, keywords to include and words to exclude, level (intern, entry, 0 to 2 years: `max_years`), locations and whether remote or hybrid is fine, countries, work authorization (`needs_sponsorship`), salary floor, company size and stage, industries to favour or avoid, and target companies. Put the target companies in `targets.csv` (find each one's careers page; set `ats` when you know it).
+3. Make sure `notes.md`, `voice.md` and `profile.json` are filled; if a section is empty, ask for it once, in one batched question.
+4. Set up three standing chats, each with one job. Their opening prompts are in `$HUB/sessions/`:
    - **MAIN** (`main.md`): postings, fit checks, CVs, letters, forms, hub logging.
    - **TEXT** (`text.md`): outreach to recruiters, hiring managers and alumni, replies, follow-ups, email drafts; never submits applications.
    - **ANALYSIS** (`analysis.md`): `stats.py`, response and interview funnels, what to change, and the site traffic report (portfolio-traffic skill).
@@ -65,6 +71,14 @@ Read `notes.md` first. Recheck volatile facts against their source. Never invent
 Write everything in the user's own voice: read `$HUB/voice.md` first, then apply the `unslop` skill (it is user-invoked only, so read `~/.claude/skills/unslop/SKILL.md` and apply it). First person, contractions, plain sentences, one idea each. State what is true in positive terms; skip odd negations and defensive wording ("every claim is true", "without any help"). When the user pastes their own words, keep their structure, ideas and phrases; fix spelling and grammar and stop. "Why us" answers give one genuine line on what draws them to this employer, then spend the rest on what they bring: a real story, how they work, what they'd do there. Never restate the employer's product, funding or mission back to them. No recycled stock lines across answers.
 
 ## Workflows
+
+**Find jobs** ("find me jobs", "any new jobs this week?"):
+1. Run `python3 $HUB/tools/find_jobs.py` (add `--company <name>` for one company, `--min-score N` to be stricter). It reads the `search` block and `targets.csv`, queries each target's public board (Greenhouse, Lever, Ashby, SmartRecruiters, Workable), filters and scores the postings, and adds new ones to `leads.csv`.
+2. Broader search for roles outside the target list: use web search and the browser with the same specs on job boards that fit the user's field: general boards (LinkedIn, Indeed, Handshake, Wellfound, university career portals), and field-specific ones (Behance, Dribbble or Working Not Working for design; eFinancialCareers and companies' graduate programs for business and finance; field associations and journals' job boards elsewhere). For each match, find the employer's own posting (its ATS or careers page) and prefer that link over the aggregator's. Drop anything already in `applications.csv` or `leads.csv`, then append rows to `leads.csv` with `status` new, a score on the same scale as the script's (about 3 to 9) and a `why`. Rules: read public listings only; never log in, apply or message anyone without the user's yes; respect each site's terms and robots rules and keep a human pace; stop at any CAPTCHA or sign-in wall.
+3. Show a ranked shortlist (best 10 or so): title, company, location, pay when stated, why it fits, gaps (years asked, sponsorship, location). Use `industries_favor`/`industries_avoid` and company size or stage from the specs to break ties.
+4. The user picks. Each pick goes through **Add a job** below; set its lead to `added` (and the rest of the shortlist the user rejects to `skipped`).
+5. "Add these companies to my targets": append rows to `targets.csv` (company, careers page or slug, ats if known, a note), then run `find_jobs.py --company <name>` for each.
+Weekly (or "any new jobs this week?"): rerun steps 1 and 2 and report only the new leads. The Leads view on the dashboard lists them too.
 
 **Add a job** (the user pastes a link or text): fetch the current posting with web or browser tools. Drop links already in applications.csv (match `link`/`apply_link`) and closed postings. Redirect links that stop at a human check (CAPTCHA, Cloudflare) are a hard stop: ask for the company and title and find the employer's own posting. New company → copy `_template` to `companies/<company>/`, add an `about` row and a companies.csv row (fill what research verifies; mark aggregator-only figures "unverified"; leave unknowns blank). Create the application folder, save the full posting as `<Exact Role Title>.txt`, add the applications.csv row with status `interested`, `found` = today and every listing field the posting states (including `posted`), and a `listing` row: must-haves, nice-to-haves, values, the work itself, comp and benefits, visa, tags.
 

@@ -1,0 +1,4 @@
+company,careers,ats,note
+Acme Robotics,acme-robotics-example,greenhouse,"Example row (business/strategy): Greenhouse board slug. Replace with a real company."
+Bluebird Studio,https://jobs.lever.co/bluebird-studio-example,,"Example row (design): a Lever board URL; the ATS is detected from the URL."
+Example Health Labs,https://careers.example.com/jobs,,"Example row (software/data): a careers page; the tool reads it once (if robots.txt allows) to find the embedded board."

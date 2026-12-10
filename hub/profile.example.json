@@ -315,5 +315,73 @@
     "<your all skills, roughly by breadth of use>"
    ]
   ]
+ },
+ {
+  "group": "Job search",
+  "search": {
+   "_help": "Read by tools/find_jobs.py and by Claude when searching job boards. Words match whole words, case-insensitive. Replace the example values.",
+   "titles": [
+    "analyst",
+    "strategy",
+    "designer"
+   ],
+   "keywords": [
+    "market research",
+    "excel",
+    "figma",
+    "brand"
+   ],
+   "exclude": [
+    "senior",
+    "director",
+    "principal",
+    "phd"
+   ],
+   "levels": [
+    "intern",
+    "internship",
+    "entry level",
+    "junior",
+    "new grad",
+    "associate",
+    "graduate"
+   ],
+   "max_years": 2,
+   "locations": [
+    "Chicago",
+    "New York"
+   ],
+   "countries": [
+    "United States",
+    "USA",
+    "US"
+   ],
+   "remote_ok": true,
+   "hybrid_ok": true,
+   "needs_sponsorship": false,
+   "salary_min": 50000,
+   "currency": "USD",
+   "company_size": [
+    "startup",
+    "mid-size"
+   ],
+   "company_stage": [
+    "seed",
+    "series a",
+    "series b",
+    "public"
+   ],
+   "industries_favor": [
+    "consumer goods",
+    "design agencies"
+   ],
+   "industries_avoid": [
+    "gambling"
+   ],
+   "target_companies": [
+    "Acme Robotics",
+    "Bluebird Studio"
+   ]
+  }
  }
 ]

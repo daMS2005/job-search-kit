@@ -17,6 +17,7 @@ Write facts, not polish: numbers, dates, links, who did what. Date anything that
 
 ## 2. What I'm looking for
 
+- **Search specs:** the job finder reads them from the `search` block in `profile.json` (titles, keywords, exclude words, level, locations, salary floor, target companies). Keep the reasons here and the values there.
 - **Kinds of roles (2 to 4):** each kind with the base CV it uses, e.g. "Strategy / business analyst → resumes/resume-strategy.tex".
 - **Level:** e.g. entry level, new grad, 0 to 2 years, internships.
 - **Industries and employer types:** what excites you, and what you'd rather avoid.

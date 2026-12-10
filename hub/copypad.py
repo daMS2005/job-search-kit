@@ -40,7 +40,8 @@ for a in csv.DictReader(open(HUB / "applications.csv")):
 apps.sort(key=lambda x: (x["found"], int(x["id"][1:])), reverse=True)
 
 profile = HUB / "profile.json" if (HUB / "profile.json").exists() else HUB / "profile.example.json"
-data = {"profile": json.loads(profile.read_text()), "apps": apps}
+leads = list(csv.DictReader(open(HUB / "leads.csv"))) if (HUB / "leads.csv").exists() else []
+data = {"profile": [g for g in json.loads(profile.read_text()) if "fields" in g], "apps": apps, "leads": leads}
 template = (HUB / "copypad.template.html").read_text()
 out = HUB / "copypad"
 out.mkdir(exist_ok=True)

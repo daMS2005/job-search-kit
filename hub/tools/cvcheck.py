@@ -21,7 +21,7 @@ def file_prefix():
         p = HUB / name
         if p.exists():
             for group in json.loads(p.read_text()):
-                for label, value in group["fields"]:
+                for label, value in group.get("fields", []):
                     if label == "Full name" and value and not value.startswith("<"):
                         return re.sub(r"[^A-Za-z0-9]+", "_", value).strip("_")
     return "My"

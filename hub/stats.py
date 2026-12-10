@@ -26,6 +26,14 @@ for src, n in Counter(r["source"] or "?" for r in sent).most_common():
     got = sum(1 for r in responded if (r["source"] or "?") == src)
     print(f"  {src}: {n} / {got} ({pct(got, n)})")
 
+leads_file = Path(__file__).with_name("leads.csv")
+if leads_file.exists():
+    leads = list(csv.DictReader(open(leads_file)))
+    applied_links = {r[k] for r in sent for k in ("link", "apply_link") if r[k]}
+    got = sum(1 for l in leads if l["url"] in applied_links or l["status"] == "applied")
+    print(f"Leads {len(leads)} · " + ", ".join(f"{k} {v}" for k, v in Counter(l["status"] for l in leads).most_common())
+          + f" · leads applied {got} ({pct(got, len(leads))})")
+
 today = date.today()
 weeks = Counter((today - d(r["applied"])).days // 7 for r in sent)
 print("Applied per week (this week first):", " ".join(str(weeks.get(w, 0)) for w in range(8)))
