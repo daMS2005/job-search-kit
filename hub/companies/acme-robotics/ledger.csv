@@ -1,0 +1,4 @@
+date,application,kind,title,detail,file_or_sources
+2026-01-12,,about,Acme Robotics (fictional),Example company. Builds warehouse robots; about 400 people per their site.,https://example.com/acme-robotics
+2026-01-12,A1,listing,"Analyst, Strategy","Must: Excel modeling, market sizing, clear writing. Nice: robotics or logistics exposure. Hybrid Chicago.","companies/acme-robotics/2026-01-12-analyst-strategy/Analyst, Strategy.txt"
+2026-01-12,A1,fit,Fit check,"Met: modeling, market sizing (case competition), writing. Gap: no logistics experience; name it once in the letter.",

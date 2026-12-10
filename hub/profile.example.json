@@ -1,0 +1,319 @@
+[
+ {
+  "group": "Basics",
+  "fields": [
+   [
+    "First name",
+    "<your first name>"
+   ],
+   [
+    "Last name",
+    "<your last name>"
+   ],
+   [
+    "Full name",
+    "<your full name>"
+   ],
+   [
+    "Email",
+    "<your email>"
+   ],
+   [
+    "Phone",
+    "<your phone>"
+   ],
+   [
+    "Phone (digits)",
+    "<your phone>"
+   ],
+   [
+    "Street address",
+    "<your street address>"
+   ],
+   [
+    "City",
+    "<your city>"
+   ],
+   [
+    "State",
+    "<your state>"
+   ],
+   [
+    "Neighborhood / cross streets",
+    "<your neighborhood / cross streets>"
+   ],
+   [
+    "Postal code",
+    "<your postal code>"
+   ],
+   [
+    "Country",
+    "<your country>"
+   ],
+   [
+    "Location",
+    "<your location>"
+   ],
+   [
+    "LinkedIn",
+    "<your linkedin>"
+   ],
+   [
+    "Portfolio / website",
+    "<your portfolio / website>"
+   ],
+   [
+    "GitHub / Behance / Dribbble / other profile",
+    "<your github / behance / dribbble / other profile>"
+   ],
+   [
+    "Other link",
+    "<your other link>"
+   ]
+  ]
+ },
+ {
+  "group": "Education",
+  "fields": [
+   [
+    "School",
+    "<your school>"
+   ],
+   [
+    "Degree",
+    "<your degree>"
+   ],
+   [
+    "Field of study",
+    "<your field of study>"
+   ],
+   [
+    "Graduation year",
+    "<your graduation year>"
+   ],
+   [
+    "Graduation month (only if required)",
+    "<your graduation month>"
+   ],
+   [
+    "GPA (only if required)",
+    "<your gpa>"
+   ]
+  ]
+ },
+ {
+  "group": "Most recent role",
+  "fields": [
+   [
+    "Company",
+    "<your company>"
+   ],
+   [
+    "Title",
+    "<your title>"
+   ],
+   [
+    "Location",
+    "<your location>"
+   ],
+   [
+    "Start",
+    "<your start>"
+   ],
+   [
+    "End",
+    "<your end>"
+   ]
+  ]
+ },
+ {
+  "group": "Work authorization",
+  "fields": [
+   [
+    "Authorized to work in the country of the job?",
+    "<your authorized to work in the country of the job>"
+   ],
+   [
+    "Need sponsorship now or in the future?",
+    "<your need sponsorship now or in the future>"
+   ],
+   [
+    "Citizenship / status",
+    "<your citizenship / status>"
+   ],
+   [
+    "Export-control person status (only if asked)?",
+    "<your export-control person status>"
+   ],
+   [
+    "Willing to relocate?",
+    "<your willing to relocate>"
+   ],
+   [
+    "Start date (only if asked)",
+    "<your start date>"
+   ],
+   [
+    "Office ranking",
+    "<your office ranking>"
+   ],
+   [
+    "Work mode preference",
+    "<your work mode preference>"
+   ],
+   [
+    "Valid driver's license?",
+    "<your valid driver's license>"
+   ]
+  ]
+ },
+ {
+  "group": "Voluntary self-identification",
+  "fields": [
+   [
+    "Gender",
+    "<your gender>"
+   ],
+   [
+    "Hispanic or Latino?",
+    "<your hispanic or latino>"
+   ],
+   [
+    "Race (multi-select)",
+    "<your race>"
+   ],
+   [
+    "Race (single choice)",
+    "<your race>"
+   ],
+   [
+    "Veteran status",
+    "<your veteran status>"
+   ],
+   [
+    "Disability",
+    "<your disability>"
+   ]
+  ]
+ },
+ {
+  "group": "Standard answers",
+  "fields": [
+   [
+    "Offer deadline / timeline",
+    "<your offer deadline / timeline>"
+   ],
+   [
+    "Role type",
+    "<your role type>"
+   ],
+   [
+    "How did you hear about us (default)",
+    "<your how did you hear about us>"
+   ],
+   [
+    "Previously employed by this company?",
+    "<your previously employed by this company>"
+   ],
+   [
+    "Biggest professional influence",
+    "<your biggest professional influence>"
+   ],
+   [
+    "Hobby that shapes how you work",
+    "<your hobby that shapes how you work>"
+   ],
+   [
+    "Newsletters / reading",
+    "<your newsletters / reading>"
+   ],
+   [
+    "Ideal work environment",
+    "<your ideal work environment>"
+   ],
+   [
+    "Live work / portfolio links",
+    "<your live work / portfolio links>"
+   ],
+   [
+    "School name fallback (if your school is missing from a picker)",
+    "<your school name fallback>"
+   ],
+   [
+    "Political donations or campaign volunteering in the past two years (you or spouse)?",
+    "<your political donations or campaign volunteering in the past two years>"
+   ],
+   [
+    "Relatives or household members employed by this company (or its auditor)?",
+    "<your relatives or household members employed by this company>"
+   ],
+   [
+    "Family with a business relationship, investment or role at this firm's portfolio companies, competitors, suppliers, clients or investors?",
+    "<your family with a business relationship, investment or role at this firm's portfolio companies, competitors, suppliers, clients or investors>"
+   ],
+   [
+    "Related to firm personnel, or a Government Official (including state-owned entities)?",
+    "<your related to firm personnel, or a government official>"
+   ],
+   [
+    "Outside business activities (boards, consulting, other employment)?",
+    "<your outside business activities>"
+   ],
+   [
+    "GPA (4.0 scale)",
+    "<your gpa>"
+   ],
+   [
+    "Immediate family in healthcare, government or tied to the employer?",
+    "<your immediate family in healthcare, government or tied to the employer>"
+   ],
+   [
+    "Ever involuntarily discharged / fired / asked to resign?",
+    "<your ever involuntarily discharged / fired / asked to resign>"
+   ],
+   [
+    "Sanctions / debarment / exclusion lists",
+    "<your sanctions / debarment / exclusion lists>"
+   ],
+   [
+    "Consent to AI-assisted application review / AI job matching",
+    "<your consent to ai-assisted application review / ai job matching>"
+   ]
+  ]
+ },
+ {
+  "group": "Additional comments",
+  "fields": [
+   [
+    "Gap context (only when you choose to share it)",
+    "<your gap context>"
+   ]
+  ]
+ },
+ {
+  "group": "Work history (ATS)",
+  "fields": [
+   [
+    "Most recent role description (one line on the role, then one line per result)",
+    "<your most recent role description>"
+   ],
+   [
+    "Second role description",
+    "<your second role description>"
+   ],
+   [
+    "Websites (your priority order)",
+    "<your websites>"
+   ]
+  ]
+ },
+ {
+  "group": "Skills (ATS)",
+  "fields": [
+   [
+    "All skills, roughly by breadth of use (pick the posting's most relevant first)",
+    "<your all skills, roughly by breadth of use>"
+   ]
+  ]
+ }
+]

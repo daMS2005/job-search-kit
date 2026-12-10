@@ -1,0 +1,15 @@
+% Cover letter in the CV's style. tools/cvcheck.py --letter builds it; by hand, from an application folder:
+%   pandoc -f markdown -t latex cover-letter.txt -o body.tex
+%   TEXINPUTS=$HUB/resumes: xelatex -jobname=Your_Name_Cover_Letter_<Company> $HUB/resumes/cover-letter.tex
+\input{common}
+\begin{document}
+\newgeometry{margin=1in}
+\fontsize{11pt}{15pt}\selectfont
+\cvheader
+\vspace{10pt}\hrule height 0.6pt\vspace{18pt}
+\today
+\vspace{14pt}
+\setlength{\parskip}{9pt}\raggedright\frenchspacing
+
+\input{body}
+\end{document}

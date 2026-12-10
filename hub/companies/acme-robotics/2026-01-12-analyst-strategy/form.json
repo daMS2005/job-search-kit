@@ -1,0 +1,28 @@
+[
+ {
+  "section": "General information",
+  "label": "First name",
+  "value": "Alex"
+ },
+ {
+  "section": "General information",
+  "label": "Email",
+  "value": "alex@example.com"
+ },
+ {
+  "section": "Links",
+  "label": "LinkedIn",
+  "value": "https://www.linkedin.com/in/example-alex"
+ },
+ {
+  "section": "Questions",
+  "label": "Why are you interested in Acme Robotics? (150 words)",
+  "value": "",
+  "note": "ask me: draft from notes.md after I give one line on why"
+ },
+ {
+  "section": "Questions",
+  "label": "Are you authorized to work in the US?",
+  "value": "<from profile.json>"
+ }
+]

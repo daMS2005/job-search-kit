@@ -1,0 +1,39 @@
+\documentclass[10pt]{article}
+\usepackage[letterpaper,margin=0.6in,top=0.45in,bottom=0.45in]{geometry}
+\usepackage{fontspec}
+% Arial ships with macOS and Windows; on Linux install it or swap in another font (e.g. Liberation Sans).
+\setmainfont{Arial}
+% Optional fix (needs the Arial Unicode MS font, macOS; delete these three lines if you lack it):
+% Arial's semicolon glyph extracts as U+037E (Greek question mark) in ATS parsers; borrow it from Arial Unicode MS, which maps it to U+003B.
+\newfontfamily\semicolonfont{Arial Unicode MS}[BoldFont={Arial Unicode MS},BoldFeatures={FakeBold=2}]
+{\catcode`\;=\active \gdef;{{\semicolonfont\char"3B}}}
+\AtBeginDocument{\catcode`\;=\active}
+\usepackage{tabularx,array}\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\linespread{1.08}
+
+% bold uppercase heading over a full-width rule
+\renewcommand{\section}[1]{\vspace{4pt}{\bfseries\MakeUppercase{#1}}\par\vspace{1.5pt}\hrule height 0.6pt\vspace{3pt}}
+% bold organization | bold location, then bold role | dates
+\newcommand{\entry}[4]{{\bfseries #1}\hfill{\bfseries #2}\par{\bfseries #3}\hfill #4\par}
+% what kind of organization, set beside its bold name
+\newcommand{\kind}[1]{ \,|\, {\mdseries\itshape #1}}
+% project heading: bold name | tools, then the date on the right
+\newcommand{\project}[3]{{\bfseries #1} \,|\, {\itshape #2}\hfill #3\par}
+\newenvironment{points}{\begin{list}{\small●}{\setlength{\leftmargin}{16pt}\setlength{\labelsep}{7pt}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\setlength{\topsep}{1.5pt}}}{\end{list}\vspace{2pt}}
+
+% placeholder for a result still to be filled in
+\newcommand{\ph}[1]{\textbf{[#1]}}
+
+% Your header: name, one line of location/status, one line of links. Edit once; every CV and letter uses it.
+% Art/design: put the portfolio link first. Business: LinkedIn first. Software: GitHub or portfolio first.
+\newcommand{\cvheader}{%
+\begin{center}
+{\Large\bfseries ALEX EXAMPLE}\par\vspace{2pt}
+Springfield, USA \,|\, Open to Relocation\par
+\href{mailto:alex@example.com}{alex@example.com} \,|\, \href{https://example.com/portfolio}{Portfolio} \,|\, \href{https://www.linkedin.com/in/example-alex}{LinkedIn}
+\end{center}\vspace{-8pt}}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- macOS only: keeps tools/hubserver.py running from login.
+     Replace /Users/YOU/job-search with your hub path and the python3 path with the output of `which python3`.
+     Install: cp tools/com.example.jobhub.plist ~/Library/LaunchAgents/ && launchctl load ~/Library/LaunchAgents/com.example.jobhub.plist -->
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.example.jobhub</string>
+  <key>ProgramArguments</key><array><string>/usr/bin/python3</string><string>/Users/YOU/job-search/tools/hubserver.py</string></array>
+  <key>EnvironmentVariables</key><dict><key>PATH</key><string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/Library/TeX/texbin</string></dict>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardErrorPath</key><string>/tmp/jobhub.err</string>
+</dict></plist>

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Job Applications"
+  short_description: "Research, tailor, track, and prepare applications"
+  default_prompt: "Use $job-apps to research this role, assess fit, update my ledgers, and prepare the application materials."
+policy:
+  allow_implicit_invocation: true

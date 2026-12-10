@@ -1,0 +1,63 @@
+% Example base CV for a fictional person. Copy it to resume-<kind>.tex for each kind of role you target
+% (2 to 4 bases, e.g. resume-strategy.tex, resume-design.tex), then tailor a copy per application.
+% Build and check: python3 tools/cvcheck.py resumes/resume-example.tex
+%
+% Section names are yours to choose; \section{} takes any title. Common swaps:
+%   "Selected Work"  ->  Projects / Portfolio / Case Work / Exhibitions / Publications / Research
+%   "Leadership"     ->  Activities / Volunteering / Awards
+% Order sections by what the posting values most: experience first if you have relevant jobs,
+% selected work first if your portfolio or projects are the strongest evidence.
+% Business candidates: lead bullets with quantified impact. Art and design: link the portfolio in
+% the header and name the pieces here. Technical roles: name the tools in each entry's heading.
+\input{common}
+\begin{document}
+\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000
+\cvheader
+
+\section{Summary}
+Recent Economics graduate with a minor in Graphic Design who turns research into clear recommendations and visuals. Experience across marketing, market research and brand work for small organizations. Works closely with the people who use the work and takes ownership from brief to delivery.
+
+\section{Education}
+\entry{Example State University}{Springfield, USA}{Bachelor of Arts in Economics, Minor in Graphic Design}{May 2026}
+
+\section{Experience}
+% \entry{Organization\kind{what it is}}{Location}{Role}{Dates}
+\entry{Sunrise Bakery Co.\kind{Regional food brand, fictional}}{Springfield, USA}{Marketing Intern}{Jun 2025 -- Aug 2025}
+\begin{points}
+\item Ran a customer survey of 300 shoppers and turned the results into a new loyalty offer.
+\item Redesigned in-store signage for 12 locations, \textbf{raising pastry add-on sales by about 8\%}.
+\item Built a weekly sales dashboard in Excel that the store managers used to plan orders.
+\end{points}
+\entry{Example State University Library}{Springfield, USA}{Research Assistant}{Sep 2024 -- May 2026}
+\begin{points}
+\item Collected and cleaned survey data for a faculty study on student spending.
+\item Wrote two short research summaries that the library shared with incoming students.
+\end{points}
+
+\section{Selected Work}
+% \project{Name}{medium, tools or methods}{year}; first bullet says what it is and who it was for.
+\project{Delivery Market Sizing}{Case competition, Excel, PowerPoint}{2026}
+\begin{points}
+\item Sized a regional same-day delivery market for a four-person case team; \textbf{placed 2nd of 30 teams}.
+\item Built the bottom-up model and presented the go-to-market plan to a panel of three judges.
+\end{points}
+\project{Spring Theater Festival Identity}{Brand identity, Illustrator, InDesign}{2025}
+\begin{points}
+\item Designed the logo, posters and signage for a student theater festival with an audience of about 900.
+\item Delivered a one-page brand guide so volunteers could make new materials in the same style.
+\end{points}
+
+\section{Leadership}
+\begin{points}
+\item \textbf{Treasurer}, Student Film Society: managed a yearly budget and ran two fundraising screenings.
+\item \textbf{Peer Tutor}, Economics Department: tutored first-year students in microeconomics.
+\end{points}
+
+\section{Skills}
+\begin{points}
+\item \textbf{Tools:} Excel, PowerPoint, Figma, Adobe Illustrator, InDesign, Google Sheets
+\item \textbf{Methods:} Market research, survey design, financial modeling, brand identity, presenting
+\item \textbf{Languages:} English (native), Spanish (conversational)
+\end{points}
+
+\end{document}

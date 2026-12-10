@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Application Copypad</title>
+<style>
+:root{
+  --bg:#f6f5f2;--panel:#ffffff;--side:#efede8;--fg:#1d1b18;--mute:#6f6a62;--line:#e3dfd7;
+  --accent:#2f5d50;--accentfg:#ffffff;--chip:#ebe8e1;--warn:#9a5b00;--warnbg:#fff4df;--danger:#a3321f;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#141412;--panel:#1c1b19;--side:#181715;--fg:#ebe8e2;--mute:#9d978d;--line:#2c2a26;
+  --accent:#7fb8a4;--accentfg:#10201b;--chip:#26241f;--warn:#f0b35a;--warnbg:#2b2213;--danger:#f08a72;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.layout{display:grid;grid-template-columns:290px 1fr;min-height:100vh}
+aside{background:var(--side);border-right:1px solid var(--line);padding:20px 14px;position:sticky;top:0;height:100vh;overflow:auto}
+.brand{font-weight:650;font-size:17px;margin:0 6px 2px}
+.sub{color:var(--mute);font-size:12.5px;margin:0 6px 16px}
+.navhead{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:18px 6px 6px}
+.nav a{display:block;text-decoration:none;color:inherit;padding:9px 10px;border-radius:9px;margin-bottom:2px}
+.nav a:hover{background:var(--chip)}
+.nav a.on{background:var(--panel);box-shadow:0 0 0 1px var(--line)}
+.nav .co{font-weight:600}
+.nav .ro{font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav .meta{font-size:12px;color:var(--mute);margin-top:3px;display:flex;gap:8px;flex-wrap:wrap}
+.todo{color:var(--warn);font-weight:600}
+main{padding:28px 36px 90px;max-width:900px;width:100%}
+.top{display:flex;gap:12px;align-items:center;margin-bottom:20px}
+input[type=search]{flex:1;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--fg);font-size:15px}
+h1{font-size:26px;line-height:1.2;margin:0}
+.role{font-size:16px;color:var(--mute);margin:4px 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.chip{background:var(--chip);border-radius:999px;padding:3px 10px;font-size:12.5px}
+.chip.due{color:var(--danger);font-weight:600}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.btnlink{display:inline-block;text-decoration:none;background:var(--accent);color:var(--accentfg);padding:7px 14px;border-radius:8px;font-size:14px;font-weight:550}
+.btnlink.ghost{background:transparent;color:var(--fg);box-shadow:inset 0 0 0 1px var(--line)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:6px 18px 10px;margin:16px 0}
+.card h2{font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);margin:12px 0 4px}
+.f{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:12px 0;border-top:1px solid var(--line)}
+.card h2+.f{border-top:0}
+.lab{grid-column:1/-1;font-size:13px;color:var(--mute)}
+.val{font-family:var(--mono);font-size:14px;word-break:break-word;align-self:center}
+.val.long{font-family:inherit;font-size:14.5px;white-space:pre-wrap;line-height:1.6;background:var(--bg);border-radius:10px;padding:12px 14px}
+.note{grid-column:1/2;font-size:12.5px;color:var(--mute)}
+.need{grid-column:1/-1;background:var(--warnbg);color:var(--warn);border-radius:8px;padding:8px 12px;font-size:13.5px}
+.need b{font-weight:650}
+button.copy{align-self:start;background:var(--accent);color:var(--accentfg);border:0;border-radius:8px;padding:6px 14px;font-size:13px;font-weight:550;cursor:pointer;min-width:70px}
+button.copy.ok{opacity:.65}
+.count{font-size:12px;color:var(--mute);grid-column:1/2}
+.hide{display:none!important}
+@media (max-width:820px){
+  .layout{grid-template-columns:1fr}
+  aside{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:14px 16px}
+  .nav{display:flex;gap:6px;overflow-x:auto}
+  .nav a{min-width:200px}
+  main{padding:20px 16px 80px}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside>
+    <div class="brand">Copypad</div>
+    <div class="sub">Click Copy, paste into the form. · <a href="/outreach">Outreach</a></div>
+    <div class="nav" id="nav"></div>
+  </aside>
+  <main>
+    <div class="top"><input type="search" id="q" placeholder="Filter this page: phone, why, reference…"></div>
+    <div id="view"></div>
+  </main>
+</div>
+<script>
+const DATA=/*DATA*/null;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=d=>d?new Date(d+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}):'';
+const daysTo=d=>Math.ceil((new Date(d+'T23:59')-new Date())/864e5);
+const isLong=v=>!v.startsWith('/')&&(v.length>90||v.includes('\n'));
+const todo=a=>a.sections.flatMap(s=>s.fields).filter(f=>!f.value&&/ask me/i.test(f.note)).length;
+
+function field(label,value,note){
+  if(!value&&/ask me|fill|confirm/i.test(note||''))
+    return `<div class="f"><div class="lab">${esc(label)}</div><div class="need"><b>Needs your answer.</b> ${esc(note.replace(/^ask me\s*/i,''))}</div></div>`;
+  if(!value) return `<div class="f"><div class="lab">${esc(label)}</div><div class="note">Leave blank${note?' · '+esc(note):''}</div></div>`;
+  const long=isLong(value);
+  return `<div class="f"><div class="lab">${esc(label)}</div>
+    <div class="val${long?' long':''}">${esc(value)}</div><button class="copy" data-v="${esc(value)}">Copy</button>
+    ${long?`<div class="count">${value.length} characters</div>`:''}${note?`<div class="note">${esc(note)}</div>`:''}</div>`;
+}
+const card=(title,body)=>`<section class="card"><h2>${esc(title)}</h2>${body}</section>`;
+
+function nav(cur){
+  const items=DATA.apps.map(a=>{
+    const t=todo(a),d=a.deadline?daysTo(a.deadline):null;
+    return `<a href="#${a.id}" class="${cur===a.id?'on':''}"><div class="co">${esc(a.company)}</div><div class="ro">${esc(a.role)}</div>
+      <div class="meta"><span>Found ${fmt(a.found)}</span>${a.deadline?`<span${d<=7?' class="todo"':''}>Due ${fmt(a.deadline)}</span>`:''}${t?`<span class="todo">${t} to answer</span>`:''}</div></a>`;
+  }).join('');
+  document.getElementById('nav').innerHTML=
+    `<a href="#profile" class="${cur==='profile'?'on':''}"><div class="co">My profile</div><div class="ro">Contact, education, EEO</div></a>
+     <div class="navhead">Job postings · newest first</div>${items}`;
+}
+
+function viewApp(a){
+  const d=a.deadline?daysTo(a.deadline):null;
+  let h=`<h1>${esc(a.company)}</h1><div class="role">${esc(a.role)}</div><div class="chips">
+    <span class="chip">${esc(a.status)}</span><span class="chip">Found ${fmt(a.found)}</span>
+    ${a.deadline?`<span class="chip${d<=7?' due':''}">Due ${fmt(a.deadline)} · ${d} days</span>`:''}
+    ${a.work_mode?`<span class="chip">${esc(a.work_mode)}</span>`:''}${a.salary?`<span class="chip">${esc(a.salary)}</span>`:''}</div>
+    <div class="actions">${a.apply_link?`<a class="btnlink" target="_blank" href="${esc(a.apply_link)}">Open application ↗</a>`:''}
+    ${a.link?`<a class="btnlink ghost" target="_blank" href="${esc(a.link)}">Job listing ↗</a>`:''}</div>`;
+  if(a.files.length) h+=card('Files to upload',a.files.map(f=>field(f.name,f.path,'In the file picker press Cmd+Shift+G and paste this path')).join(''));
+  for(const s of a.sections) h+=card(s.title,s.fields.map(f=>field(f.label,f.value,f.note)).join(''));
+  if(a.letter) h+=card('Cover letter',field('Full text',a.letter,''));
+  if(a.dms.length) h+=card('People to DM',a.dms.map(p=>field(`${p.name} · ${p.title}${p.link?' · '+p.link:''}`,p.draft,'')).join(''));
+  return h;
+}
+function viewProfile(){
+  return `<h1>My profile</h1><div class="role">Standard answers for every form</div>`+
+    DATA.profile.map(g=>card(g.group,g.fields.map(([l,v])=>field(l,v,'')).join(''))).join('');
+}
+function render(){
+  const id=location.hash.slice(1)||DATA.apps[0]?.id||'profile';
+  const a=DATA.apps.find(x=>x.id===id);
+  nav(a?a.id:'profile');
+  document.getElementById('view').innerHTML=a?viewApp(a):viewProfile();
+  document.getElementById('q').value='';window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button.copy');if(!b)return;
+  navigator.clipboard.writeText(b.dataset.v).then(()=>{b.textContent='Copied';b.classList.add('ok');
+    setTimeout(()=>{b.textContent='Copy';b.classList.remove('ok')},1200)});
+});
+document.getElementById('q').addEventListener('input',e=>{
+  const q=e.target.value.toLowerCase();
+  document.querySelectorAll('#view .f').forEach(r=>r.classList.toggle('hide',!!q&&!r.textContent.toLowerCase().includes(q)));
+  document.querySelectorAll('#view .card').forEach(c=>c.classList.toggle('hide',!!q&&!c.querySelector('.f:not(.hide)')));
+});
+addEventListener('hashchange',render);render();
+</script>
+</body>
+</html>

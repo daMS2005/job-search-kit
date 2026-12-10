@@ -1,0 +1,7 @@
+# Your keyword vocabulary for preflight's coverage report. One term per line; lines starting with # are ignored.
+# preflight lists which of these a posting uses and which of those your CV already contains.
+# Fill it with the words postings in YOUR field repeat: tools, methods, deliverables, industries, soft skills.
+# Add a term the first time a posting uses one that matters. Examples by field (delete what does not apply):
+#   business:  financial modeling, market research, Excel, PowerPoint, stakeholder management, due diligence
+#   design:    Figma, Adobe Illustrator, brand identity, typography, user research, prototyping
+#   software:  Python, SQL, APIs, testing, cloud

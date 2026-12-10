@@ -1,0 +1,292 @@
+{"t": "2026-01-01T21:00:00", "e": "pageview", "m": "/", "sid": "s012", "page": "/", "source": "google", "ref": "https://www.google.com/", "campaign": "", "device": "desktop", "vw": 1280, "city": "Toronto", "country": "CA", "os": "macOS", "browser": "Firefox", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-01T21:00:00", "e": "pageview", "m": "/", "sid": "s017", "page": "/", "source": "email", "ref": "https://mail.example.com/", "campaign": "", "device": "mobile", "vw": 375, "city": "Boston", "country": "US", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-01T21:00:17", "e": "section", "m": "hero", "sid": "s017", "page": "/", "i": 0}
+{"t": "2026-01-01T21:00:21", "e": "section", "m": "hero", "sid": "s012", "page": "/", "i": 0}
+{"t": "2026-01-01T21:00:27", "e": "section", "m": "about", "sid": "s017", "page": "/", "i": 1}
+{"t": "2026-01-01T21:00:27", "e": "scroll", "m": "25", "sid": "s017", "page": "/"}
+{"t": "2026-01-01T21:00:32", "e": "visit-end", "m": "59", "sid": "s017", "page": "/", "dwell": {"hero": 30, "about": 29}}
+{"t": "2026-01-01T21:00:41", "e": "section", "m": "about", "sid": "s012", "page": "/", "i": 1}
+{"t": "2026-01-01T21:01:05", "e": "section", "m": "work", "sid": "s012", "page": "/", "i": 2}
+{"t": "2026-01-01T21:01:28", "e": "section", "m": "process", "sid": "s012", "page": "/", "i": 3}
+{"t": "2026-01-01T21:01:38", "e": "section", "m": "contact", "sid": "s012", "page": "/", "i": 4}
+{"t": "2026-01-01T21:01:38", "e": "scroll", "m": "25", "sid": "s012", "page": "/"}
+{"t": "2026-01-01T21:01:38", "e": "scroll", "m": "50", "sid": "s012", "page": "/"}
+{"t": "2026-01-01T21:01:38", "e": "scroll", "m": "75", "sid": "s012", "page": "/"}
+{"t": "2026-01-01T21:01:38", "e": "cv", "m": "/cv.pdf", "sid": "s012", "page": "/", "label": "Download CV"}
+{"t": "2026-01-01T21:01:43", "e": "visit-end", "m": "99", "sid": "s012", "page": "/", "dwell": {"hero": 20, "about": 13, "work": 10, "process": 28, "contact": 28}}
+{"t": "2026-01-02T10:00:00", "e": "pageview", "m": "/", "sid": "s000", "page": "/", "source": "google", "ref": "https://www.google.com/", "campaign": "", "device": "mobile", "vw": 375, "city": "Toronto", "country": "CA", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-02T10:00:06", "e": "section", "m": "hero", "sid": "s000", "page": "/", "i": 0}
+{"t": "2026-01-02T10:00:12", "e": "section", "m": "about", "sid": "s000", "page": "/", "i": 1}
+{"t": "2026-01-02T10:00:29", "e": "section", "m": "work", "sid": "s000", "page": "/", "i": 2}
+{"t": "2026-01-02T10:00:51", "e": "section", "m": "process", "sid": "s000", "page": "/", "i": 3}
+{"t": "2026-01-02T10:01:02", "e": "section", "m": "contact", "sid": "s000", "page": "/", "i": 4}
+{"t": "2026-01-02T10:01:26", "e": "section", "m": "footer", "sid": "s000", "page": "/", "i": 5}
+{"t": "2026-01-02T10:01:26", "e": "scroll", "m": "25", "sid": "s000", "page": "/"}
+{"t": "2026-01-02T10:01:26", "e": "scroll", "m": "50", "sid": "s000", "page": "/"}
+{"t": "2026-01-02T10:01:26", "e": "scroll", "m": "75", "sid": "s000", "page": "/"}
+{"t": "2026-01-02T10:01:26", "e": "scroll", "m": "100", "sid": "s000", "page": "/"}
+{"t": "2026-01-02T10:01:31", "e": "visit-end", "m": "84", "sid": "s000", "page": "/", "dwell": {"hero": 10, "about": 20, "work": 4, "process": 6, "contact": 23, "footer": 21}}
+{"t": "2026-01-03T20:00:00", "e": "pageview", "m": "/", "sid": "k0", "page": "/", "source": "direct", "ref": "", "campaign": "", "device": "desktop", "vw": 1440, "city": "Springfield", "country": "US", "os": "macOS", "browser": "Chrome", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-03T20:00:21", "e": "section", "m": "hero", "sid": "k0", "page": "/", "i": 0}
+{"t": "2026-01-03T20:00:46", "e": "section", "m": "about", "sid": "k0", "page": "/", "i": 1}
+{"t": "2026-01-03T20:00:46", "e": "scroll", "m": "25", "sid": "k0", "page": "/"}
+{"t": "2026-01-03T20:00:51", "e": "visit-end", "m": "24", "sid": "k0", "page": "/", "dwell": {"hero": 5, "about": 19}}
+{"t": "2026-01-05T09:00:00", "e": "pageview", "m": "/", "sid": "s033", "page": "/", "source": "direct", "ref": "", "campaign": "", "device": "desktop", "vw": 1920, "city": "Austin", "country": "US", "os": "macOS", "browser": "Firefox", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-05T09:00:20", "e": "section", "m": "hero", "sid": "s033", "page": "/", "i": 0}
+{"t": "2026-01-05T09:00:24", "e": "section", "m": "about", "sid": "s033", "page": "/", "i": 1}
+{"t": "2026-01-05T09:00:24", "e": "scroll", "m": "25", "sid": "s033", "page": "/"}
+{"t": "2026-01-05T09:00:29", "e": "visit-end", "m": "50", "sid": "s033", "page": "/", "dwell": {"hero": 21, "about": 29}}
+{"t": "2026-01-05T16:00:00", "e": "pageview", "m": "/", "sid": "s023", "page": "/", "source": "direct", "ref": "", "campaign": "", "device": "mobile", "vw": 390, "city": "London", "country": "GB", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-05T16:00:09", "e": "section", "m": "hero", "sid": "s023", "page": "/", "i": 0}
+{"t": "2026-01-05T16:00:20", "e": "section", "m": "about", "sid": "s023", "page": "/", "i": 1}
+{"t": "2026-01-05T16:00:37", "e": "section", "m": "work", "sid": "s023", "page": "/", "i": 2}
+{"t": "2026-01-05T16:00:37", "e": "scroll", "m": "25", "sid": "s023", "page": "/"}
+{"t": "2026-01-05T16:00:37", "e": "scroll", "m": "50", "sid": "s023", "page": "/"}
+{"t": "2026-01-05T16:00:42", "e": "visit-end", "m": "51", "sid": "s023", "page": "/", "dwell": {"hero": 24, "about": 8, "work": 19}}
+{"t": "2026-01-08T09:00:00", "e": "pageview", "m": "/", "sid": "s001", "page": "/", "source": "email", "ref": "https://mail.example.com/", "campaign": "", "device": "mobile", "vw": 390, "city": "Boston", "country": "US", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-08T09:00:00", "e": "pageview", "m": "/", "sid": "s008", "page": "/", "source": "google", "ref": "https://www.google.com/", "campaign": "", "device": "mobile", "vw": 430, "city": "Chicago", "country": "US", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-08T09:00:09", "e": "section", "m": "hero", "sid": "s001", "page": "/", "i": 0}
+{"t": "2026-01-08T09:00:23", "e": "section", "m": "hero", "sid": "s008", "page": "/", "i": 0}
+{"t": "2026-01-08T09:00:31", "e": "section", "m": "about", "sid": "s001", "page": "/", "i": 1}
+{"t": "2026-01-08T09:00:37", "e": "section", "m": "about", "sid": "s008", "page": "/", "i": 1}
+{"t": "2026-01-08T09:00:55", "e": "section", "m": "work", "sid": "s001", "page": "/", "i": 2}
+{"t": "2026-01-08T09:00:57", "e": "section", "m": "work", "sid": "s008", "page": "/", "i": 2}
+{"t": "2026-01-08T09:01:10", "e": "section", "m": "process", "sid": "s001", "page": "/", "i": 3}
+{"t": "2026-01-08T09:01:21", "e": "section", "m": "process", "sid": "s008", "page": "/", "i": 3}
+{"t": "2026-01-08T09:01:26", "e": "section", "m": "contact", "sid": "s008", "page": "/", "i": 4}
+{"t": "2026-01-08T09:01:31", "e": "section", "m": "contact", "sid": "s001", "page": "/", "i": 4}
+{"t": "2026-01-08T09:01:31", "e": "scroll", "m": "25", "sid": "s001", "page": "/"}
+{"t": "2026-01-08T09:01:31", "e": "scroll", "m": "50", "sid": "s001", "page": "/"}
+{"t": "2026-01-08T09:01:31", "e": "scroll", "m": "75", "sid": "s001", "page": "/"}
+{"t": "2026-01-08T09:01:31", "e": "cv", "m": "/cv.pdf", "sid": "s001", "page": "/", "label": "Download CV"}
+{"t": "2026-01-08T09:01:36", "e": "visit-end", "m": "67", "sid": "s001", "page": "/", "dwell": {"hero": 6, "about": 21, "work": 9, "process": 6, "contact": 25}}
+{"t": "2026-01-08T09:01:51", "e": "section", "m": "footer", "sid": "s008", "page": "/", "i": 5}
+{"t": "2026-01-08T09:01:51", "e": "scroll", "m": "25", "sid": "s008", "page": "/"}
+{"t": "2026-01-08T09:01:51", "e": "scroll", "m": "50", "sid": "s008", "page": "/"}
+{"t": "2026-01-08T09:01:51", "e": "scroll", "m": "75", "sid": "s008", "page": "/"}
+{"t": "2026-01-08T09:01:51", "e": "scroll", "m": "100", "sid": "s008", "page": "/"}
+{"t": "2026-01-08T09:01:56", "e": "visit-end", "m": "119", "sid": "s008", "page": "/", "dwell": {"hero": 21, "about": 7, "work": 22, "process": 24, "contact": 17, "footer": 28}}
+{"t": "2026-01-08T15:00:00", "e": "pageview", "m": "/", "sid": "r0", "page": "/", "source": "linkedin", "ref": "https://www.linkedin.com/", "campaign": "", "device": "desktop", "vw": 1512, "city": "Portland", "country": "US", "os": "macOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-08T15:00:25", "e": "section", "m": "hero", "sid": "r0", "page": "/", "i": 0}
+{"t": "2026-01-08T15:00:49", "e": "section", "m": "about", "sid": "r0", "page": "/", "i": 1}
+{"t": "2026-01-08T15:00:55", "e": "section", "m": "work", "sid": "r0", "page": "/", "i": 2}
+{"t": "2026-01-08T15:01:00", "e": "section", "m": "process", "sid": "r0", "page": "/", "i": 3}
+{"t": "2026-01-08T15:01:24", "e": "section", "m": "contact", "sid": "r0", "page": "/", "i": 4}
+{"t": "2026-01-08T15:01:24", "e": "work-item", "m": "/work/festival-identity", "sid": "r0", "page": "/", "label": "Festival identity"}
+{"t": "2026-01-08T15:01:24", "e": "scroll", "m": "25", "sid": "r0", "page": "/"}
+{"t": "2026-01-08T15:01:24", "e": "scroll", "m": "50", "sid": "r0", "page": "/"}
+{"t": "2026-01-08T15:01:24", "e": "scroll", "m": "75", "sid": "r0", "page": "/"}
+{"t": "2026-01-08T15:01:29", "e": "visit-end", "m": "151", "sid": "r0", "page": "/", "dwell": {"hero": 25, "about": 10, "work": 95, "process": 7, "contact": 14}}
+{"t": "2026-01-08T17:00:00", "e": "pageview", "m": "/", "sid": "s032", "page": "/", "source": "email", "ref": "https://mail.example.com/", "campaign": "", "device": "desktop", "vw": 1440, "city": "Toronto", "country": "CA", "os": "Windows", "browser": "Chrome", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-08T17:00:24", "e": "section", "m": "hero", "sid": "s032", "page": "/", "i": 0}
+{"t": "2026-01-08T17:00:30", "e": "section", "m": "about", "sid": "s032", "page": "/", "i": 1}
+{"t": "2026-01-08T17:00:50", "e": "section", "m": "work", "sid": "s032", "page": "/", "i": 2}
+{"t": "2026-01-08T17:00:58", "e": "section", "m": "process", "sid": "s032", "page": "/", "i": 3}
+{"t": "2026-01-08T17:01:21", "e": "section", "m": "contact", "sid": "s032", "page": "/", "i": 4}
+{"t": "2026-01-08T17:01:35", "e": "section", "m": "footer", "sid": "s032", "page": "/", "i": 5}
+{"t": "2026-01-08T17:01:35", "e": "scroll", "m": "25", "sid": "s032", "page": "/"}
+{"t": "2026-01-08T17:01:35", "e": "scroll", "m": "50", "sid": "s032", "page": "/"}
+{"t": "2026-01-08T17:01:35", "e": "scroll", "m": "75", "sid": "s032", "page": "/"}
+{"t": "2026-01-08T17:01:35", "e": "scroll", "m": "100", "sid": "s032", "page": "/"}
+{"t": "2026-01-08T17:01:40", "e": "visit-end", "m": "126", "sid": "s032", "page": "/", "dwell": {"hero": 10, "about": 21, "work": 30, "process": 24, "contact": 15, "footer": 26}}
+{"t": "2026-01-09T11:00:00", "e": "pageview", "m": "/", "sid": "s007", "page": "/", "source": "github", "ref": "https://github.com/", "campaign": "", "device": "desktop", "vw": 1440, "city": "Austin", "country": "US", "os": "macOS", "browser": "Firefox", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-09T11:00:25", "e": "section", "m": "hero", "sid": "s007", "page": "/", "i": 0}
+{"t": "2026-01-09T11:00:36", "e": "section", "m": "about", "sid": "s007", "page": "/", "i": 1}
+{"t": "2026-01-09T11:00:36", "e": "scroll", "m": "25", "sid": "s007", "page": "/"}
+{"t": "2026-01-09T11:00:41", "e": "visit-end", "m": "22", "sid": "s007", "page": "/", "dwell": {"hero": 15, "about": 7}}
+{"t": "2026-01-09T21:00:00", "e": "pageview", "m": "/", "sid": "k1", "page": "/", "source": "direct", "ref": "", "campaign": "", "device": "desktop", "vw": 1440, "city": "Springfield", "country": "US", "os": "macOS", "browser": "Chrome", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-09T21:00:12", "e": "section", "m": "hero", "sid": "k1", "page": "/", "i": 0}
+{"t": "2026-01-09T21:00:18", "e": "section", "m": "about", "sid": "k1", "page": "/", "i": 1}
+{"t": "2026-01-09T21:00:18", "e": "scroll", "m": "25", "sid": "k1", "page": "/"}
+{"t": "2026-01-09T21:00:23", "e": "visit-end", "m": "58", "sid": "k1", "page": "/", "dwell": {"hero": 28, "about": 30}}
+{"t": "2026-01-10T10:00:00", "e": "pageview", "m": "/", "sid": "n0", "page": "/", "notrack": true}
+{"t": "2026-01-10T17:00:00", "e": "pageview", "m": "/", "sid": "s003", "page": "/", "source": "google", "ref": "https://www.google.com/", "campaign": "", "device": "mobile", "vw": 430, "city": "Austin", "country": "US", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-10T17:00:00", "e": "pageview", "m": "/", "sid": "s018", "page": "/", "source": "linkedin", "ref": "https://www.linkedin.com/", "campaign": "portfolio-launch", "device": "mobile", "vw": 390, "city": "Austin", "country": "US", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-10T17:00:05", "e": "section", "m": "hero", "sid": "s018", "page": "/", "i": 0}
+{"t": "2026-01-10T17:00:18", "e": "section", "m": "hero", "sid": "s003", "page": "/", "i": 0}
+{"t": "2026-01-10T17:00:20", "e": "section", "m": "about", "sid": "s018", "page": "/", "i": 1}
+{"t": "2026-01-10T17:00:23", "e": "visit-end", "m": "12", "sid": "s003", "page": "/", "dwell": {"hero": 12}}
+{"t": "2026-01-10T17:00:45", "e": "section", "m": "work", "sid": "s018", "page": "/", "i": 2}
+{"t": "2026-01-10T17:01:05", "e": "section", "m": "process", "sid": "s018", "page": "/", "i": 3}
+{"t": "2026-01-10T17:01:05", "e": "scroll", "m": "25", "sid": "s018", "page": "/"}
+{"t": "2026-01-10T17:01:05", "e": "scroll", "m": "50", "sid": "s018", "page": "/"}
+{"t": "2026-01-10T17:01:05", "e": "scroll", "m": "75", "sid": "s018", "page": "/"}
+{"t": "2026-01-10T17:01:10", "e": "visit-end", "m": "80", "sid": "s018", "page": "/", "dwell": {"hero": 26, "about": 17, "work": 21, "process": 16}}
+{"t": "2026-01-10T18:00:00", "e": "pageview", "m": "/", "sid": "s031", "page": "/", "source": "github", "ref": "https://github.com/", "campaign": "", "device": "desktop", "vw": 1440, "city": "London", "country": "GB", "os": "Windows", "browser": "Firefox", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-10T18:00:14", "e": "section", "m": "hero", "sid": "s031", "page": "/", "i": 0}
+{"t": "2026-01-10T18:00:28", "e": "section", "m": "about", "sid": "s031", "page": "/", "i": 1}
+{"t": "2026-01-10T18:00:33", "e": "section", "m": "work", "sid": "s031", "page": "/", "i": 2}
+{"t": "2026-01-10T18:00:43", "e": "section", "m": "process", "sid": "s031", "page": "/", "i": 3}
+{"t": "2026-01-10T18:00:52", "e": "section", "m": "contact", "sid": "s031", "page": "/", "i": 4}
+{"t": "2026-01-10T18:01:06", "e": "section", "m": "footer", "sid": "s031", "page": "/", "i": 5}
+{"t": "2026-01-10T18:01:06", "e": "scroll", "m": "25", "sid": "s031", "page": "/"}
+{"t": "2026-01-10T18:01:06", "e": "scroll", "m": "50", "sid": "s031", "page": "/"}
+{"t": "2026-01-10T18:01:06", "e": "scroll", "m": "75", "sid": "s031", "page": "/"}
+{"t": "2026-01-10T18:01:06", "e": "scroll", "m": "100", "sid": "s031", "page": "/"}
+{"t": "2026-01-10T18:01:06", "e": "cv", "m": "/cv.pdf", "sid": "s031", "page": "/", "label": "Download CV"}
+{"t": "2026-01-10T18:01:11", "e": "visit-end", "m": "74", "sid": "s031", "page": "/", "dwell": {"hero": 20, "about": 10, "work": 12, "process": 14, "contact": 3, "footer": 15}}
+{"t": "2026-01-10T19:00:00", "e": "pageview", "m": "/", "sid": "s006", "page": "/", "source": "linkedin", "ref": "https://www.linkedin.com/", "campaign": "portfolio-launch", "device": "mobile", "vw": 430, "city": "London", "country": "GB", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-10T19:00:09", "e": "section", "m": "hero", "sid": "s006", "page": "/", "i": 0}
+{"t": "2026-01-10T19:00:16", "e": "section", "m": "about", "sid": "s006", "page": "/", "i": 1}
+{"t": "2026-01-10T19:00:21", "e": "section", "m": "work", "sid": "s006", "page": "/", "i": 2}
+{"t": "2026-01-10T19:00:34", "e": "section", "m": "process", "sid": "s006", "page": "/", "i": 3}
+{"t": "2026-01-10T19:00:45", "e": "section", "m": "contact", "sid": "s006", "page": "/", "i": 4}
+{"t": "2026-01-10T19:01:01", "e": "section", "m": "footer", "sid": "s006", "page": "/", "i": 5}
+{"t": "2026-01-10T19:01:01", "e": "scroll", "m": "25", "sid": "s006", "page": "/"}
+{"t": "2026-01-10T19:01:01", "e": "scroll", "m": "50", "sid": "s006", "page": "/"}
+{"t": "2026-01-10T19:01:01", "e": "scroll", "m": "75", "sid": "s006", "page": "/"}
+{"t": "2026-01-10T19:01:01", "e": "scroll", "m": "100", "sid": "s006", "page": "/"}
+{"t": "2026-01-10T19:01:01", "e": "cv", "m": "/cv.pdf", "sid": "s006", "page": "/", "label": "Download CV"}
+{"t": "2026-01-10T19:01:06", "e": "visit-end", "m": "101", "sid": "s006", "page": "/", "dwell": {"hero": 22, "about": 18, "work": 9, "process": 7, "contact": 15, "footer": 30}}
+{"t": "2026-01-10T21:00:00", "e": "pageview", "m": "/", "sid": "s022", "page": "/", "source": "linkedin", "ref": "https://www.linkedin.com/", "campaign": "", "device": "mobile", "vw": 375, "city": "Denver", "country": "US", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-10T21:00:08", "e": "section", "m": "hero", "sid": "s022", "page": "/", "i": 0}
+{"t": "2026-01-10T21:00:13", "e": "visit-end", "m": "25", "sid": "s022", "page": "/", "dwell": {"hero": 25}}
+{"t": "2026-01-11T04:00:00", "e": "pageview", "m": "/", "sid": "b0", "page": "/", "bot": true}
+{"t": "2026-01-11T04:00:00", "e": "pageview", "m": "/", "sid": "b1", "page": "/", "bot": true}
+{"t": "2026-01-11T14:00:00", "e": "pageview", "m": "/", "sid": "s005", "page": "/", "source": "email", "ref": "https://mail.example.com/", "campaign": "", "device": "desktop", "vw": 1536, "city": "Boston", "country": "US", "os": "macOS", "browser": "Firefox", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-11T14:00:06", "e": "section", "m": "hero", "sid": "s005", "page": "/", "i": 0}
+{"t": "2026-01-11T14:00:25", "e": "section", "m": "about", "sid": "s005", "page": "/", "i": 1}
+{"t": "2026-01-11T14:00:25", "e": "scroll", "m": "25", "sid": "s005", "page": "/"}
+{"t": "2026-01-11T14:00:30", "e": "visit-end", "m": "36", "sid": "s005", "page": "/", "dwell": {"hero": 11, "about": 25}}
+{"t": "2026-01-11T19:00:00", "e": "pageview", "m": "/", "sid": "s020", "page": "/", "source": "linkedin", "ref": "https://www.linkedin.com/", "campaign": "", "device": "desktop", "vw": 1920, "city": "Boston", "country": "US", "os": "macOS", "browser": "Chrome", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-11T19:00:04", "e": "section", "m": "hero", "sid": "s020", "page": "/", "i": 0}
+{"t": "2026-01-11T19:00:10", "e": "section", "m": "about", "sid": "s020", "page": "/", "i": 1}
+{"t": "2026-01-11T19:00:24", "e": "section", "m": "work", "sid": "s020", "page": "/", "i": 2}
+{"t": "2026-01-11T19:00:44", "e": "section", "m": "process", "sid": "s020", "page": "/", "i": 3}
+{"t": "2026-01-11T19:01:04", "e": "section", "m": "contact", "sid": "s020", "page": "/", "i": 4}
+{"t": "2026-01-11T19:01:16", "e": "section", "m": "footer", "sid": "s020", "page": "/", "i": 5}
+{"t": "2026-01-11T19:01:16", "e": "scroll", "m": "25", "sid": "s020", "page": "/"}
+{"t": "2026-01-11T19:01:16", "e": "scroll", "m": "50", "sid": "s020", "page": "/"}
+{"t": "2026-01-11T19:01:16", "e": "scroll", "m": "75", "sid": "s020", "page": "/"}
+{"t": "2026-01-11T19:01:16", "e": "scroll", "m": "100", "sid": "s020", "page": "/"}
+{"t": "2026-01-11T19:01:21", "e": "visit-end", "m": "114", "sid": "s020", "page": "/", "dwell": {"hero": 27, "about": 17, "work": 22, "process": 22, "contact": 9, "footer": 17}}
+{"t": "2026-01-11T20:00:00", "e": "pageview", "m": "/", "sid": "s011", "page": "/", "source": "google", "ref": "https://www.google.com/", "campaign": "", "device": "mobile", "vw": 414, "city": "Chicago", "country": "US", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-11T20:00:20", "e": "section", "m": "hero", "sid": "s011", "page": "/", "i": 0}
+{"t": "2026-01-11T20:00:30", "e": "section", "m": "about", "sid": "s011", "page": "/", "i": 1}
+{"t": "2026-01-11T20:00:30", "e": "scroll", "m": "25", "sid": "s011", "page": "/"}
+{"t": "2026-01-11T20:00:35", "e": "visit-end", "m": "22", "sid": "s011", "page": "/", "dwell": {"hero": 3, "about": 19}}
+{"t": "2026-01-12T09:00:00", "e": "pageview", "m": "/", "sid": "s030", "page": "/", "source": "google", "ref": "https://www.google.com/", "campaign": "", "device": "desktop", "vw": 1280, "city": "London", "country": "GB", "os": "Windows", "browser": "Chrome", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-12T09:00:17", "e": "section", "m": "hero", "sid": "s030", "page": "/", "i": 0}
+{"t": "2026-01-12T09:00:22", "e": "section", "m": "about", "sid": "s030", "page": "/", "i": 1}
+{"t": "2026-01-12T09:00:22", "e": "scroll", "m": "25", "sid": "s030", "page": "/"}
+{"t": "2026-01-12T09:00:27", "e": "visit-end", "m": "13", "sid": "s030", "page": "/", "dwell": {"hero": 8, "about": 5}}
+{"t": "2026-01-12T14:00:00", "e": "pageview", "m": "/", "sid": "s024", "page": "/", "source": "direct", "ref": "", "campaign": "", "device": "desktop", "vw": 1440, "city": "Denver", "country": "US", "os": "Windows", "browser": "Firefox", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-12T14:00:18", "e": "section", "m": "hero", "sid": "s024", "page": "/", "i": 0}
+{"t": "2026-01-12T14:00:22", "e": "section", "m": "about", "sid": "s024", "page": "/", "i": 1}
+{"t": "2026-01-12T14:00:22", "e": "scroll", "m": "25", "sid": "s024", "page": "/"}
+{"t": "2026-01-12T14:00:27", "e": "visit-end", "m": "40", "sid": "s024", "page": "/", "dwell": {"hero": 25, "about": 15}}
+{"t": "2026-01-12T15:00:00", "e": "pageview", "m": "/", "sid": "r1", "page": "/", "source": "linkedin", "ref": "https://www.linkedin.com/", "campaign": "", "device": "desktop", "vw": 1512, "city": "Portland", "country": "US", "os": "macOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-12T15:00:05", "e": "section", "m": "hero", "sid": "r1", "page": "/", "i": 0}
+{"t": "2026-01-12T15:00:09", "e": "section", "m": "about", "sid": "r1", "page": "/", "i": 1}
+{"t": "2026-01-12T15:00:30", "e": "section", "m": "work", "sid": "r1", "page": "/", "i": 2}
+{"t": "2026-01-12T15:00:41", "e": "section", "m": "process", "sid": "r1", "page": "/", "i": 3}
+{"t": "2026-01-12T15:00:53", "e": "section", "m": "contact", "sid": "r1", "page": "/", "i": 4}
+{"t": "2026-01-12T15:00:53", "e": "work-item", "m": "/work/festival-identity", "sid": "r1", "page": "/", "label": "Festival identity"}
+{"t": "2026-01-12T15:00:53", "e": "scroll", "m": "25", "sid": "r1", "page": "/"}
+{"t": "2026-01-12T15:00:53", "e": "scroll", "m": "50", "sid": "r1", "page": "/"}
+{"t": "2026-01-12T15:00:53", "e": "scroll", "m": "75", "sid": "r1", "page": "/"}
+{"t": "2026-01-12T15:00:53", "e": "cv", "m": "/cv.pdf", "sid": "r1", "page": "/", "label": "Download CV"}
+{"t": "2026-01-12T15:00:58", "e": "visit-end", "m": "162", "sid": "r1", "page": "/", "dwell": {"hero": 23, "about": 23, "work": 95, "process": 18, "contact": 3}}
+{"t": "2026-01-12T16:00:00", "e": "pageview", "m": "/", "sid": "s014", "page": "/", "source": "google", "ref": "https://www.google.com/", "campaign": "", "device": "desktop", "vw": 1280, "city": "Toronto", "country": "CA", "os": "macOS", "browser": "Edge", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-12T16:00:23", "e": "section", "m": "hero", "sid": "s014", "page": "/", "i": 0}
+{"t": "2026-01-12T16:00:27", "e": "section", "m": "about", "sid": "s014", "page": "/", "i": 1}
+{"t": "2026-01-12T16:00:51", "e": "section", "m": "work", "sid": "s014", "page": "/", "i": 2}
+{"t": "2026-01-12T16:01:15", "e": "section", "m": "process", "sid": "s014", "page": "/", "i": 3}
+{"t": "2026-01-12T16:01:40", "e": "section", "m": "contact", "sid": "s014", "page": "/", "i": 4}
+{"t": "2026-01-12T16:01:56", "e": "section", "m": "footer", "sid": "s014", "page": "/", "i": 5}
+{"t": "2026-01-12T16:01:56", "e": "scroll", "m": "25", "sid": "s014", "page": "/"}
+{"t": "2026-01-12T16:01:56", "e": "scroll", "m": "50", "sid": "s014", "page": "/"}
+{"t": "2026-01-12T16:01:56", "e": "scroll", "m": "75", "sid": "s014", "page": "/"}
+{"t": "2026-01-12T16:01:56", "e": "scroll", "m": "100", "sid": "s014", "page": "/"}
+{"t": "2026-01-12T16:02:01", "e": "visit-end", "m": "100", "sid": "s014", "page": "/", "dwell": {"hero": 29, "about": 18, "work": 14, "process": 5, "contact": 6, "footer": 28}}
+{"t": "2026-01-12T18:00:00", "e": "pageview", "m": "/", "sid": "s010", "page": "/", "source": "google", "ref": "https://www.google.com/", "campaign": "", "device": "desktop", "vw": 1280, "city": "Denver", "country": "US", "os": "macOS", "browser": "Edge", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-12T18:00:18", "e": "section", "m": "hero", "sid": "s010", "page": "/", "i": 0}
+{"t": "2026-01-12T18:00:37", "e": "section", "m": "about", "sid": "s010", "page": "/", "i": 1}
+{"t": "2026-01-12T18:00:37", "e": "scroll", "m": "25", "sid": "s010", "page": "/"}
+{"t": "2026-01-12T18:00:42", "e": "visit-end", "m": "30", "sid": "s010", "page": "/", "dwell": {"hero": 18, "about": 12}}
+{"t": "2026-01-13T17:00:00", "e": "pageview", "m": "/", "sid": "s029", "page": "/", "source": "github", "ref": "https://github.com/", "campaign": "", "device": "desktop", "vw": 1366, "city": "London", "country": "GB", "os": "macOS", "browser": "Firefox", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-13T17:00:14", "e": "section", "m": "hero", "sid": "s029", "page": "/", "i": 0}
+{"t": "2026-01-13T17:00:19", "e": "visit-end", "m": "9", "sid": "s029", "page": "/", "dwell": {"hero": 9}}
+{"t": "2026-01-14T11:00:00", "e": "pageview", "m": "/", "sid": "s004", "page": "/", "source": "linkedin", "ref": "https://www.linkedin.com/", "campaign": "", "device": "mobile", "vw": 414, "city": "Boston", "country": "US", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-14T11:00:05", "e": "section", "m": "hero", "sid": "s004", "page": "/", "i": 0}
+{"t": "2026-01-14T11:00:11", "e": "section", "m": "about", "sid": "s004", "page": "/", "i": 1}
+{"t": "2026-01-14T11:00:11", "e": "scroll", "m": "25", "sid": "s004", "page": "/"}
+{"t": "2026-01-14T11:00:16", "e": "visit-end", "m": "51", "sid": "s004", "page": "/", "dwell": {"hero": 24, "about": 27}}
+{"t": "2026-01-14T13:00:00", "e": "pageview", "m": "/", "sid": "s027", "page": "/", "source": "direct", "ref": "", "campaign": "", "device": "desktop", "vw": 1920, "city": "Chicago", "country": "US", "os": "Windows", "browser": "Chrome", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-14T13:00:09", "e": "section", "m": "hero", "sid": "s027", "page": "/", "i": 0}
+{"t": "2026-01-14T13:00:14", "e": "section", "m": "about", "sid": "s027", "page": "/", "i": 1}
+{"t": "2026-01-14T13:00:14", "e": "scroll", "m": "25", "sid": "s027", "page": "/"}
+{"t": "2026-01-14T13:00:19", "e": "visit-end", "m": "19", "sid": "s027", "page": "/", "dwell": {"hero": 11, "about": 8}}
+{"t": "2026-01-14T21:00:00", "e": "pageview", "m": "/", "sid": "s015", "page": "/", "source": "github", "ref": "https://github.com/", "campaign": "", "device": "desktop", "vw": 1536, "city": "Austin", "country": "US", "os": "macOS", "browser": "Chrome", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-14T21:00:06", "e": "section", "m": "hero", "sid": "s015", "page": "/", "i": 0}
+{"t": "2026-01-14T21:00:15", "e": "section", "m": "about", "sid": "s015", "page": "/", "i": 1}
+{"t": "2026-01-14T21:00:15", "e": "scroll", "m": "25", "sid": "s015", "page": "/"}
+{"t": "2026-01-14T21:00:20", "e": "visit-end", "m": "34", "sid": "s015", "page": "/", "dwell": {"hero": 26, "about": 8}}
+{"t": "2026-01-15T21:00:00", "e": "pageview", "m": "/", "sid": "s016", "page": "/", "source": "linkedin", "ref": "https://www.linkedin.com/", "campaign": "", "device": "mobile", "vw": 390, "city": "Austin", "country": "US", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-15T21:00:19", "e": "section", "m": "hero", "sid": "s016", "page": "/", "i": 0}
+{"t": "2026-01-15T21:00:34", "e": "section", "m": "about", "sid": "s016", "page": "/", "i": 1}
+{"t": "2026-01-15T21:00:34", "e": "scroll", "m": "25", "sid": "s016", "page": "/"}
+{"t": "2026-01-15T21:00:39", "e": "visit-end", "m": "31", "sid": "s016", "page": "/", "dwell": {"hero": 24, "about": 7}}
+{"t": "2026-01-16T14:00:00", "e": "pageview", "m": "/", "sid": "s013", "page": "/", "source": "google", "ref": "https://www.google.com/", "campaign": "", "device": "mobile", "vw": 375, "city": "Denver", "country": "US", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-16T14:00:12", "e": "section", "m": "hero", "sid": "s013", "page": "/", "i": 0}
+{"t": "2026-01-16T14:00:17", "e": "visit-end", "m": "18", "sid": "s013", "page": "/", "dwell": {"hero": 18}}
+{"t": "2026-01-16T19:00:00", "e": "pageview", "m": "/", "sid": "s009", "page": "/", "source": "github", "ref": "https://github.com/", "campaign": "", "device": "mobile", "vw": 430, "city": "Denver", "country": "US", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-16T19:00:05", "e": "section", "m": "hero", "sid": "s009", "page": "/", "i": 0}
+{"t": "2026-01-16T19:00:09", "e": "section", "m": "about", "sid": "s009", "page": "/", "i": 1}
+{"t": "2026-01-16T19:00:17", "e": "section", "m": "work", "sid": "s009", "page": "/", "i": 2}
+{"t": "2026-01-16T19:00:24", "e": "section", "m": "process", "sid": "s009", "page": "/", "i": 3}
+{"t": "2026-01-16T19:00:47", "e": "section", "m": "contact", "sid": "s009", "page": "/", "i": 4}
+{"t": "2026-01-16T19:00:53", "e": "section", "m": "footer", "sid": "s009", "page": "/", "i": 5}
+{"t": "2026-01-16T19:00:53", "e": "scroll", "m": "25", "sid": "s009", "page": "/"}
+{"t": "2026-01-16T19:00:53", "e": "scroll", "m": "50", "sid": "s009", "page": "/"}
+{"t": "2026-01-16T19:00:53", "e": "scroll", "m": "75", "sid": "s009", "page": "/"}
+{"t": "2026-01-16T19:00:53", "e": "scroll", "m": "100", "sid": "s009", "page": "/"}
+{"t": "2026-01-16T19:00:53", "e": "cv", "m": "/cv.pdf", "sid": "s009", "page": "/", "label": "Download CV"}
+{"t": "2026-01-16T19:00:58", "e": "visit-end", "m": "94", "sid": "s009", "page": "/", "dwell": {"hero": 6, "about": 21, "work": 20, "process": 14, "contact": 3, "footer": 30}}
+{"t": "2026-01-17T10:00:00", "e": "pageview", "m": "/", "sid": "s025", "page": "/", "source": "email", "ref": "https://mail.example.com/", "campaign": "", "device": "desktop", "vw": 1280, "city": "Toronto", "country": "CA", "os": "Windows", "browser": "Chrome", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-17T10:00:09", "e": "section", "m": "hero", "sid": "s025", "page": "/", "i": 0}
+{"t": "2026-01-17T10:00:17", "e": "section", "m": "about", "sid": "s025", "page": "/", "i": 1}
+{"t": "2026-01-17T10:00:34", "e": "section", "m": "work", "sid": "s025", "page": "/", "i": 2}
+{"t": "2026-01-17T10:00:34", "e": "scroll", "m": "25", "sid": "s025", "page": "/"}
+{"t": "2026-01-17T10:00:34", "e": "scroll", "m": "50", "sid": "s025", "page": "/"}
+{"t": "2026-01-17T10:00:39", "e": "visit-end", "m": "70", "sid": "s025", "page": "/", "dwell": {"hero": 11, "about": 29, "work": 30}}
+{"t": "2026-01-17T13:00:00", "e": "pageview", "m": "/", "sid": "s021", "page": "/", "source": "email", "ref": "https://mail.example.com/", "campaign": "", "device": "desktop", "vw": 1366, "city": "Denver", "country": "US", "os": "Windows", "browser": "Edge", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-17T13:00:14", "e": "section", "m": "hero", "sid": "s021", "page": "/", "i": 0}
+{"t": "2026-01-17T13:00:39", "e": "section", "m": "about", "sid": "s021", "page": "/", "i": 1}
+{"t": "2026-01-17T13:00:39", "e": "scroll", "m": "25", "sid": "s021", "page": "/"}
+{"t": "2026-01-17T13:00:44", "e": "visit-end", "m": "15", "sid": "s021", "page": "/", "dwell": {"hero": 5, "about": 10}}
+{"t": "2026-01-17T17:00:00", "e": "pageview", "m": "/", "sid": "s019", "page": "/", "source": "google", "ref": "https://www.google.com/", "campaign": "", "device": "desktop", "vw": 1366, "city": "Boston", "country": "US", "os": "Windows", "browser": "Edge", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-17T17:00:08", "e": "section", "m": "hero", "sid": "s019", "page": "/", "i": 0}
+{"t": "2026-01-17T17:00:16", "e": "section", "m": "about", "sid": "s019", "page": "/", "i": 1}
+{"t": "2026-01-17T17:00:16", "e": "scroll", "m": "25", "sid": "s019", "page": "/"}
+{"t": "2026-01-17T17:00:21", "e": "visit-end", "m": "26", "sid": "s019", "page": "/", "dwell": {"hero": 8, "about": 18}}
+{"t": "2026-01-17T21:00:00", "e": "pageview", "m": "/", "sid": "s028", "page": "/", "source": "direct", "ref": "", "campaign": "", "device": "desktop", "vw": 1536, "city": "Austin", "country": "US", "os": "Windows", "browser": "Edge", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-17T21:00:04", "e": "section", "m": "hero", "sid": "s028", "page": "/", "i": 0}
+{"t": "2026-01-17T21:00:24", "e": "section", "m": "about", "sid": "s028", "page": "/", "i": 1}
+{"t": "2026-01-17T21:00:34", "e": "section", "m": "work", "sid": "s028", "page": "/", "i": 2}
+{"t": "2026-01-17T21:00:53", "e": "section", "m": "process", "sid": "s028", "page": "/", "i": 3}
+{"t": "2026-01-17T21:01:11", "e": "section", "m": "contact", "sid": "s028", "page": "/", "i": 4}
+{"t": "2026-01-17T21:01:36", "e": "section", "m": "footer", "sid": "s028", "page": "/", "i": 5}
+{"t": "2026-01-17T21:01:36", "e": "scroll", "m": "25", "sid": "s028", "page": "/"}
+{"t": "2026-01-17T21:01:36", "e": "scroll", "m": "50", "sid": "s028", "page": "/"}
+{"t": "2026-01-17T21:01:36", "e": "scroll", "m": "75", "sid": "s028", "page": "/"}
+{"t": "2026-01-17T21:01:36", "e": "scroll", "m": "100", "sid": "s028", "page": "/"}
+{"t": "2026-01-17T21:01:41", "e": "visit-end", "m": "87", "sid": "s028", "page": "/", "dwell": {"hero": 3, "about": 20, "work": 19, "process": 10, "contact": 6, "footer": 29}}
+{"t": "2026-01-18T15:00:00", "e": "pageview", "m": "/", "sid": "s002", "page": "/", "source": "email", "ref": "https://mail.example.com/", "campaign": "", "device": "mobile", "vw": 414, "city": "Chicago", "country": "US", "os": "iOS", "browser": "Safari", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-18T15:00:15", "e": "section", "m": "hero", "sid": "s002", "page": "/", "i": 0}
+{"t": "2026-01-18T15:00:26", "e": "section", "m": "about", "sid": "s002", "page": "/", "i": 1}
+{"t": "2026-01-18T15:00:26", "e": "scroll", "m": "25", "sid": "s002", "page": "/"}
+{"t": "2026-01-18T15:00:31", "e": "visit-end", "m": "40", "sid": "s002", "page": "/", "dwell": {"hero": 12, "about": 28}}
+{"t": "2026-01-18T17:00:00", "e": "pageview", "m": "/", "sid": "s026", "page": "/", "source": "direct", "ref": "", "campaign": "", "device": "desktop", "vw": 1440, "city": "London", "country": "GB", "os": "macOS", "browser": "Firefox", "lang": "en-US", "tz": "America/Chicago"}
+{"t": "2026-01-18T17:00:04", "e": "section", "m": "hero", "sid": "s026", "page": "/", "i": 0}
+{"t": "2026-01-18T17:00:10", "e": "section", "m": "about", "sid": "s026", "page": "/", "i": 1}
+{"t": "2026-01-18T17:00:22", "e": "section", "m": "work", "sid": "s026", "page": "/", "i": 2}
+{"t": "2026-01-18T17:00:45", "e": "section", "m": "process", "sid": "s026", "page": "/", "i": 3}
+{"t": "2026-01-18T17:00:56", "e": "section", "m": "contact", "sid": "s026", "page": "/", "i": 4}
+{"t": "2026-01-18T17:01:08", "e": "section", "m": "footer", "sid": "s026", "page": "/", "i": 5}
+{"t": "2026-01-18T17:01:08", "e": "scroll", "m": "25", "sid": "s026", "page": "/"}
+{"t": "2026-01-18T17:01:08", "e": "scroll", "m": "50", "sid": "s026", "page": "/"}
+{"t": "2026-01-18T17:01:08", "e": "scroll", "m": "75", "sid": "s026", "page": "/"}
+{"t": "2026-01-18T17:01:08", "e": "scroll", "m": "100", "sid": "s026", "page": "/"}
+{"t": "2026-01-18T17:01:08", "e": "cv", "m": "/cv.pdf", "sid": "s026", "page": "/", "label": "Download CV"}
+{"t": "2026-01-18T17:01:13", "e": "visit-end", "m": "121", "sid": "s026", "page": "/", "dwell": {"hero": 23, "about": 28, "work": 5, "process": 30, "contact": 5, "footer": 30}}

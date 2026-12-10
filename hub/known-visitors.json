@@ -1,0 +1,7 @@
+{
+ "_help": "Sessions that match every field of a rule are left out of traffic reports: your own devices, friends and family. Fields: city, country, os, browser, device, vw (window width), source. Entries below are fake examples; replace them.",
+ "visitors": [
+  {"label": "my laptop (example)", "city": "Springfield", "os": "macOS", "vw": 1440},
+  {"label": "family (example)", "city": "Shelbyville"}
+ ]
+}
