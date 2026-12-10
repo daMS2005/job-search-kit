@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+# build output
+*.aux
+*.log
+*.out
+*.pdf
+hub/copypad/
+hub/traffic-report.md
+hub/tools/pdftext
+# your private data if you work inside the kit instead of ~/job-search
+hub/profile.json
+hub/notes.md
+hub/voice.md
